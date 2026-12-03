@@ -14,12 +14,12 @@
 # - password  : password strength checker (Weak/Medium/Strong)
 # - port      : port number validator + well-known ports
 # - ip address: IPv4 format and range validator
-# - caesar    : Caesar cipher (encrypt / decrypt)
+# - caesar    : Caesar cipher(encrypt / decrypt)
 # - help      : list available commands
 # - exit      : quit
 #
 # Concepts Used:
-# - Object-Oriented Programming (OOP): classes, objects, methods
+# - Object-Oriented Programming (OOP):classes, objects, methods
 # - String methods (lower, isdigit, isupper, islower, split)
 # - Functions as values (passing functions without calling them)
 # - while loop, for loop
