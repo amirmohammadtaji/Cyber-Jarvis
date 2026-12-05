@@ -96,6 +96,6 @@ Cyber Jarvis is an ongoing learning project. The current version focuses on Pyth
 
 It is intended for educational use and is not a replacement for professional cybersecurity tools.
 
----
+----
 
 *Built with Python as part of my journey into programming and cybersecurity.*
