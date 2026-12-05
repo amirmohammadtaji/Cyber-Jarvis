@@ -93,7 +93,7 @@ def generate_password():
     character = string.ascii_letters + string.digits + string.punctuation
 
     while True:
-        password = " "
+        password = "  "
 
         for i in range(12):
 
