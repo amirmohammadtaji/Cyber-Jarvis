@@ -117,7 +117,7 @@ def generate_password():
     print(password)
 
 
-def check_password():
+def check_password(): 
     Password = input("Enter your password:")
 
     if len(Password) >= 8:
@@ -142,7 +142,7 @@ def check_password():
         if u.isupper():
             has_upper = True
 
-    if has_upper:
+    if has_upper: 
         print("Password has uper")
     else:
         print("Enter uper crakter")
