@@ -28,12 +28,12 @@
 # - if / elif / else 
 # - Type conversion (int)
 # - User input
-# ==========================================
-import socket
-import platform
+# ===========================================
 import uuid
-import string
 import secret
+import socket
+import string
+import platform
 
 
 class Command:
