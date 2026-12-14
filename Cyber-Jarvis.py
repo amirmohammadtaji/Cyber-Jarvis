@@ -9,7 +9,7 @@
 #
 # Commands:
 # - hello     : greeting
-# - time      : placeholder time check
+# - time      : placeholder time check 
 # - even      : even/odd checker
 # - password  : password strength checker (Weak/Medium/Strong)
 # - port      : port number validator + well-known ports 
