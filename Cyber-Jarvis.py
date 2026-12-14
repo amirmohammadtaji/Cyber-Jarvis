@@ -16,7 +16,7 @@
 # - ip address: IPv4 format and range validator 
 # - caesar    : Caesar cipher(encrypt / decrypt)
 # - help      : list available commands
-# - exit      : quit 
+# - exit      : quit  
 #
 # Concepts Used:
 # - Object-Oriented Programming (OOP):classes, objects, methods
