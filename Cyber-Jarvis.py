@@ -8,7 +8,7 @@
 # block of Cyber Jarvis. Each command is an object that
 #
 # Commands:
-# - hello     : greeting
+# - hello     : greeting 
 # - time      : placeholder time check 
 # - even      : even/odd checker
 # - password  : password strength checker (Weak/Medium/Strong)
