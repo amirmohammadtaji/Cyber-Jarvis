@@ -25,7 +25,7 @@
 # - while loop, for loop
 # - ord() / chr() and modulo (%)
 # - Dictionaries
-# - if / elif / else 
+# - if / elif / else  
 # - Type conversion (int)
 # - User input
 # =========================================== 
