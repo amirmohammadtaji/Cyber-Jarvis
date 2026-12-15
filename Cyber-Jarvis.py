@@ -13,7 +13,7 @@
 # - even      : even/odd checker
 # - password  : password strength checker (Weak/Medium/Strong) 
 # - port      : port number validator + well-known ports  
-# - ip address: IPv4 format and range validator 
+# - ip address: IPv4 format and range validator  
 # - caesar    : Caesar cipher(encrypt / decrypt) 
 # - help      : list available commands
 # - exit      : quit   
