@@ -39,7 +39,7 @@ import platform
 class Command:
     def __init__(self, name, action):
         self.name = name
-        self.action = action
+        self.action = action 
 
     def run(self):
         self.action()
