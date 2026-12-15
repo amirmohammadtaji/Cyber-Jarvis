@@ -23,7 +23,7 @@
 # - String methods (lower, isdigit, isupper, islower, split)    
 # - Functions as values (passing functions without calling them)
 # - while loop, for loop
-# - ord() / chr() and modulo (%)
+# - ord() / chr() and modulo (%) 
 # - Dictionaries
 # - if / elif / else  
 # - Type conversion (int)
