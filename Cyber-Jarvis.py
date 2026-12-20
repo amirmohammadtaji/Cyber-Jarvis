@@ -7,7 +7,7 @@
 # A terminal-based command dispatcher, the first building 
 # block of Cyber Jarvis. Each command is an object that
 #
-# Commands:   
+# Commands:    
 # - hello     : greeting 
 # - time      : placeholder time check 
 # - even      : even/odd checker
