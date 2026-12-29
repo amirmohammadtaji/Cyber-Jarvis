@@ -6,7 +6,7 @@
 # stores a name and a function, and runs it when called.
 # A terminal-based command dispatcher, the first building 
 # block of Cyber Jarvis. Each command is an object that
-#
+# 
 # Commands:    
 # - hello     : greeting 
 # - time      : placeholder time check 
