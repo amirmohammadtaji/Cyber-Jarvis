@@ -21,7 +21,7 @@
 # Concepts Used:
 # - Object-Oriented Programming (OOP):classes, objects, methods
 # - String methods (lower, isdigit, isupper, islower, split)    
-# - Functions as values (passing functions without calling them)
+# - Functions as values (passing functions without calling them) 
 # - while loop, for loop
 # - ord() / chr() and modulo (%) 
 # - Dictionaries
