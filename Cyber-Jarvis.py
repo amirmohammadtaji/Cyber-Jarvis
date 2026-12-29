@@ -5,7 +5,7 @@
 # New commands can be added without changing the core loop.
 # stores a name and a function, and runs it when called.
 # A terminal-based command dispatcher, the first building 
-# block of Cyber Jarvis. Each command is an object that
+# block of Cyber Jarvis. Each command is an object that 
 # 
 # Commands:    
 # - hello     : greeting  
