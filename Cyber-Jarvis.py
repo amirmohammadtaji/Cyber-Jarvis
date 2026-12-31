@@ -17,7 +17,7 @@
 # - caesar    : Caesar cipher(encrypt / decrypt)   
 # - help      : list available commands
 # - exit      : quit    
-#
+# 
 # Concepts Used:
 # - Object-Oriented Programming (OOP):classes, objects, methods
 # - String methods (lower, isdigit, isupper, islower, split)    
